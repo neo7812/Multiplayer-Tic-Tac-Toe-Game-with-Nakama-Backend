@@ -1,0 +1,9 @@
+node_modules/
+backend/build/
+frontend/dist/
+.env
+.env.local
+.env.production
+*.log
+.DS_Store
+pgdata/
